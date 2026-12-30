@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 import PackageDescription
 
-let bnbPackageVersion: Version = "1.18.7"
+let bnbPackageVersion: Version = "1.19.0"
 
 let package = Package(
     name: "BNBResources",
@@ -22,8 +22,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BNBResources",
-            url: "https://d2cm7wtcqqw29.cloudfront.net/1.18.7/BNBResources.zip",
-            checksum: "63cb2b80c9d105eb1151d6bfea495237b6de4dc98db0d785cedbb6ea54758016"
+            url: "https://d2cm7wtcqqw29.cloudfront.net/1.19.0/BNBResources.zip",
+            checksum: "fe8b58aae8b8da341d9867b2fe2384819edb98557abba057fdb003c261ee30d9"
         ),
     ]
 )
